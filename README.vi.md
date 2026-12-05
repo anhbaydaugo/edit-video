@@ -2,20 +2,22 @@
 
 **Skill giúp Claude tự edit video cho bạn**, kèm bộ 41 video mẫu do chính skill làm ra. Mỗi video có câu lệnh đã dùng, bạn cần đưa cho AI cái gì, công cụ nào, tốn bao nhiêu, và với phần lớn video là cả dự án để sửa lại.
 
-[![Xem trailer 2 phút](gallery/intro-preview.gif)](https://github.com/ducloc99/ai-video-edit-recipes/releases/download/v1/intro.mp4)
+[![Xem trailer 2 phút](gallery/intro-preview.gif)](https://github.com/anhbaydaugo/edit-video/releases/download/v1/intro.mp4)
 
-**[▶ Xem trailer 2 phút](https://github.com/ducloc99/ai-video-edit-recipes/releases/download/v1/intro.mp4)** · **[Cài skill](#cài-skill)** · [Mở trang xem video](index.html) · [English](README.md)
+**[▶ Xem trailer 2 phút](https://github.com/anhbaydaugo/edit-video/releases/download/v1/intro.mp4)** · **[Cài skill](#cài-skill)** · [Mở trang xem video](index.html) · [English](README.md)
+
+Chọn mẫu cho từng kênh (HMTP, P2P, MDS, MTC, MTM): xem [bảng phân loại](PHAN-LOAI-KENH.md).
 
 ## Cài skill
 
 Trong Claude Code, gõ:
 
 ```text
-/plugin marketplace add ducloc99/ai-video-edit-recipes
-/plugin install edit-agent@ai-video-edit-recipes
+/plugin marketplace add anhbaydaugo/edit-video
+/plugin install edit-agent@edit-video
 ```
 
-Hoặc chỉ cần nói với Claude Code: *"Cài skill từ https://github.com/ducloc99/ai-video-edit-recipes theo file INSTALL.md"*, Claude sẽ tự làm từng bước. Chi tiết, yêu cầu máy và cách cài bằng tay ở [INSTALL.md](INSTALL.md).
+Hoặc chỉ cần nói với Claude Code: *"Cài skill từ https://github.com/anhbaydaugo/edit-video theo file INSTALL.md"*, Claude sẽ tự làm từng bước. Chi tiết, yêu cầu máy và cách cài bằng tay ở [INSTALL.md](INSTALL.md).
 
 Cài xong, mở lại Claude Code (phiên mới) để skill được nạp.
 
@@ -44,3 +46,5 @@ Video không nằm trong git vì nặng. Tải về bằng `gh release download 
 ## Ghi nguồn
 
 Footage từ các tác giả trên Pexels (không phân phối lại trong repo). Tên thương hiệu trong video là hư cấu. Code và câu lệnh: MIT.
+
+Dựa trên repo [ducloc99/ai-video-edit-recipes](https://github.com/ducloc99/ai-video-edit-recipes) của Weekend Build. Các video mẫu trong Release `v1` được sao chép từ Release `v1` của repo đó.

@@ -2,20 +2,20 @@
 
 **A skill that makes Claude edit videos for you**, plus a gallery of 41 videos it made, each with the prompt, what you hand the AI, the tools, the cost and, for most of them, the full editable project.
 
-[![Watch the 2-minute trailer](gallery/intro-preview.gif)](https://github.com/ducloc99/ai-video-edit-recipes/releases/download/v1/intro.mp4)
+[![Watch the 2-minute trailer](gallery/intro-preview.gif)](https://github.com/anhbaydaugo/edit-video/releases/download/v1/intro.mp4)
 
-**[▶ Watch the 2-minute trailer](https://github.com/ducloc99/ai-video-edit-recipes/releases/download/v1/intro.mp4)** · **[Install the skill](#install-the-skill)** · [Open the gallery](index.html) · [Tiếng Việt](README.vi.md)
+**[▶ Watch the 2-minute trailer](https://github.com/anhbaydaugo/edit-video/releases/download/v1/intro.mp4)** · **[Install the skill](#install-the-skill)** · [Open the gallery](index.html) · [Tiếng Việt](README.vi.md)
 
 ## Install the skill
 
 In Claude Code:
 
 ```text
-/plugin marketplace add ducloc99/ai-video-edit-recipes
-/plugin install edit-agent@ai-video-edit-recipes
+/plugin marketplace add anhbaydaugo/edit-video
+/plugin install edit-agent@edit-video
 ```
 
-Or just tell Claude Code: *"Install the skill from https://github.com/ducloc99/ai-video-edit-recipes following INSTALL.md"*. Full steps, requirements and the manual install are in [INSTALL.md](INSTALL.md).
+Or just tell Claude Code: *"Install the skill from https://github.com/anhbaydaugo/edit-video following INSTALL.md"*. Full steps, requirements and the manual install are in [INSTALL.md](INSTALL.md).
 
 Then open a folder with your clips or photos and say what you want, e.g. *"Turn these clips into a 15-second ad, giant word behind the product, music only."* The skill picks the closest recipe, prepares your footage, builds the edit, checks its own frames and renders an MP4. How it works: [skills/edit-agent/SKILL.md](skills/edit-agent/SKILL.md).
 
@@ -59,3 +59,4 @@ The finished MP4s are not in git (they are large). They are attached to the GitH
 - Stock footage: [Pexels](https://www.pexels.com) creators (Alef Morais, TR Studio, cottonbro studio, Taryn Elliott, Tima Miroshnichenko, Sergei Starostin, Michael Burrows and others), used under the Pexels licence. Footage is not redistributed in this repo.
 - Brand names in the videos (NOIR, AXIS, HUSH, ACE, SKYLINE MINI, VANTA GT, Tropical Villa…) are fictional.
 - Code and prompts: MIT (see [LICENSE](LICENSE)).
+- Based on [ducloc99/ai-video-edit-recipes](https://github.com/ducloc99/ai-video-edit-recipes) by Weekend Build. The sample videos in Release `v1` are copied from that repo's Release `v1`.
